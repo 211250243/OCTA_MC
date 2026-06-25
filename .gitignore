@@ -1,0 +1,89 @@
+# OS / editor noise
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python cache / build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+pyenv/
+pyenv_mc/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs / experiment outputs
+runs/
+logs/
+log/
+*.log
+*.out
+*.err
+events.out.tfevents.*
+
+# MC-Net training snapshots / copied code / checkpoints
+model/
+snapshot*/
+checkpoints/
+outputs/
+results/
+exp/
+work_dirs/
+
+# Model weights and large binary artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.pkl
+*.pickle
+pretrained_pth/
+
+# Dataset payloads: keep split/list metadata, ignore actual data files
+# The upstream repo ships small *.list files under data/; keep those trackable.
+data/**/*
+!data/**/
+!data/**/*.list
+!data/**/*.ipynb
+
+# Common medical/image data formats
+data/**/*.h5
+data/**/*.hdf5
+data/**/*.nii
+data/**/*.nii.gz
+data/**/*.mha
+data/**/*.mhd
+data/**/*.nrrd
+data/**/*.raw
+data/**/*.npy
+data/**/*.npz
+data/**/*.mat
+data/**/*.bmp
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.tif
+data/**/*.tiff
+
+# Local configs/secrets
+.env*
+!.env.example
